@@ -19,16 +19,15 @@ Verified Meta Business Partner, LinkedIn Marketing Partner, TikTok Marketing Par
 
 ## Connect in 30 seconds
 
-```json
-// claude_desktop_config.json
-{
-  "mcpServers": {
-    "paidsync": {
-      "url": "https://mcp.paidsync.ai/mcp"
-    }
-  }
-}
-```
+One address for every client: `https://mcp.paidsync.ai/mcp`. Sign-in is OAuth, no API key.
+
+- **Claude and Claude Desktop**: add PaidSync from the [connector directory](https://claude.ai/directory/connectors/paidsync-mcpp).
+- **ChatGPT**: install PaidSync from Plugins.
+- **Claude Code**: `claude mcp add --transport http paidsync https://mcp.paidsync.ai/mcp`
+- **Codex**: `codex mcp add paidsync --url https://mcp.paidsync.ai/mcp`
+- **Cursor**: `{"mcpServers": {"paidsync": {"url": "https://mcp.paidsync.ai/mcp"}}}` in `.cursor/mcp.json`
+
+Full setup and troubleshooting: [paidsync-mcp](https://github.com/PaidSync/paidsync-mcp).
 
 ## Agent-readiness
 
@@ -36,7 +35,12 @@ Verified Meta Business Partner, LinkedIn Marketing Partner, TikTok Marketing Par
 
 ## Repos
 
-- [paidsync-mcp](https://github.com/PaidSync/paidsync-mcp). MCP server documentation, install guides, prompts library.
+- [paidsync-mcp](https://github.com/PaidSync/paidsync-mcp): setup for Claude, ChatGPT, Cursor, Claude Code and Codex, tested configs, troubleshooting.
+- [google-ads-mcp](https://github.com/PaidSync/google-ads-mcp): Google Ads MCP server, with a comparison to Google's official server.
+- [meta-ads-mcp](https://github.com/PaidSync/meta-ads-mcp): Meta Ads (Facebook and Instagram) MCP server.
+- [linkedin-ads-mcp](https://github.com/PaidSync/linkedin-ads-mcp): LinkedIn Ads MCP server.
+- [paidsync-ads-skills](https://github.com/PaidSync/paidsync-ads-skills): ten free ads skills that audit Google Ads, Meta, GA4 and Tag Manager from your exports, no account needed.
+- [paidsync-skill](https://github.com/PaidSync/paidsync-skill): PaidSync plugin for Cursor and Claude.
 
 ## Operated by
 
