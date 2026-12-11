@@ -4,7 +4,7 @@ The MCP server for running paid media with AI.
 
 **One MCP. 14 platforms. 630+ tools. Read and write across Google Ads, Meta Ads, LinkedIn Ads, TikTok Ads, Microsoft Ads, ChatGPT Ads, Snapchat Ads, Reddit Ads, Pinterest Ads, X Ads, GTM, GA4, and Google Merchant Center, plus read-only Google Search Console.**
 
-Verified Meta Business Partner, LinkedIn Marketing Partner, TikTok Marketing Partner. Founder is a Google Premier Partner (top 3 percent globally).
+Google Partner, Meta-approved app and TikTok API Platform Partner. Founded by Ahmed Ashraf, former paid media lead at Scandiweb (a 2025 Google Premier Partner).
 
 ## Quick links
 
@@ -39,8 +39,9 @@ Full setup and troubleshooting: [paidsync-mcp](https://github.com/PaidSync/paids
 - [google-ads-mcp](https://github.com/PaidSync/google-ads-mcp): Google Ads MCP server, with a comparison to Google's official server.
 - [meta-ads-mcp](https://github.com/PaidSync/meta-ads-mcp): Meta Ads (Facebook and Instagram) MCP server.
 - [linkedin-ads-mcp](https://github.com/PaidSync/linkedin-ads-mcp): LinkedIn Ads MCP server.
-- [paidsync-ads-skills](https://github.com/PaidSync/paidsync-ads-skills): ten free ads skills that audit Google Ads, Meta, GA4 and Tag Manager from your exports, no account needed.
+- [paidsync-ads-skills](https://github.com/PaidSync/paidsync-ads-skills): eighteen free ads skills that audit Google Ads, Meta, LinkedIn, GA4 and Tag Manager from your exports, no account needed.
 - [paidsync-skill](https://github.com/PaidSync/paidsync-skill): PaidSync plugin for Cursor and Claude.
+- Cursor plugins per platform: [Google Ads](https://github.com/PaidSync/paidsync-google-ads-cursor-plugin), [Meta Ads](https://github.com/PaidSync/paidsync-meta-ads-cursor-plugin), [LinkedIn Ads](https://github.com/PaidSync/paidsync-linkedin-ads-cursor-plugin), [TikTok Ads](https://github.com/PaidSync/paidsync-tiktok-ads-cursor-plugin), [Microsoft Ads](https://github.com/PaidSync/paidsync-microsoft-ads-cursor-plugin).
 
 ## Operated by
 
